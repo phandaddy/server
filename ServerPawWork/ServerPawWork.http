@@ -1,0 +1,6 @@
+@ServerPawWork_HostAddress = http://localhost:2425
+
+GET {{ServerPawWork_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
